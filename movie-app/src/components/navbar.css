@@ -1,0 +1,81 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 32px;
+background:rgba(10,10,10,0.8);
+backdrop-filter:blur(20px);
+border-bottom:1px solid rgba(255,255,255,0.08);
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 30px rgba(0,0,0,0.3);
+}
+
+.logo{
+color:#ffffff;
+font-size:1.5rem;
+font-weight:700;
+cursor:pointer;
+background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+background-clip:text;
+transition:transform 0.3s ease;
+}
+
+.logo:hover{
+transform:scale(1.05);
+}
+
+.search{
+padding:12px 20px;
+border-radius:12px;
+border:1px solid rgba(255,255,255,0.1);
+background:rgba(255,255,255,0.05);
+color:#ffffff;
+width:300px;
+font-size:0.95rem;
+transition:all 0.3s ease;
+outline:none;
+}
+
+.search::placeholder{
+color:rgba(255,255,255,0.5);
+}
+
+.search:focus{
+border-color:#667eea;
+box-shadow:0 0 20px rgba(102,126,234,0.3);
+background:rgba(255,255,255,0.08);
+}
+
+.nav-buttons{
+display:flex;
+gap:12px;
+align-items:center;
+}
+
+.nav-buttons button{
+padding:10px 20px;
+border:1px solid rgba(255,255,255,0.15);
+border-radius:10px;
+background:rgba(255,255,255,0.05);
+color:#ffffff;
+font-size:0.9rem;
+font-weight:500;
+cursor:pointer;
+transition:all 0.3s ease;
+backdrop-filter:blur(10px);
+}
+
+.nav-buttons button:hover{
+background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+border-color:transparent;
+transform:translateY(-2px);
+box-shadow:0 8px 20px rgba(102,126,234,0.4);
+}
+
+.nav-buttons button:active{
+transform:translateY(0);
+}
